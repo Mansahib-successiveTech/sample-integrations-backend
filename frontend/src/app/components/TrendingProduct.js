@@ -34,12 +34,12 @@ export default function TrendingProduct(props) {
                       {shopifyProduct?.title}
                       </h1>
                     </Link>
-                    <p
+                    {shopifyProduct?.body_html && <p
                       key={`product-description-${index}`}
                       dangerouslySetInnerHTML={{
                       __html: shopifyProduct?.body_html || '',
                       }}
-                    ></p>
+                    />}
                     </div>
                   </div>
                 </div>

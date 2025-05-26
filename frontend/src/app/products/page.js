@@ -60,12 +60,12 @@ export default function Products() {
                     <h1 className="title-font text-lg font-medium text-gray-900 mb-3">
                       {shopifyProduct?.title}
                     </h1>
-                    <p
+                    {shopifyProduct?.body_html && <p
                       key={`product-description-${index}`}
                       dangerouslySetInnerHTML={{
                         __html: shopifyProduct?.body_html || '',
                       }}
-                    ></p>
+                    />}
                     <div className="flex items-center flex-wrap">
                       <Link
                         href={`/products/${product?.slug || ''}`}
