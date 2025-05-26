@@ -60,10 +60,10 @@ export default function ProductPage({ params }) {
             <h1 className="text-gray-900 text-3xl title-font font-medium mb-1">
               {shopifyProduct?.title}
             </h1>
-            <p
+            {shopifyProduct?.body_html && <p
               key={`product-description-${slug}`}
               dangerouslySetInnerHTML={{ __html: shopifyProduct?.body_html || '' }}
-            ></p>
+            />}
             <div className="flex mt-6 items-center pb-5 border-b-2 border-gray-100 mb-5">
               <div className="flex">
                 <span className="mr-3">Available Quantity</span>

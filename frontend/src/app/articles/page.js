@@ -33,7 +33,7 @@ const articles = await getArticles()
                   {article?.description && (<p
                     className="leading-relaxed mb-3"
                     dangerouslySetInnerHTML={{ __html: article?.description }}
-                  ></p>)}
+                  />)}
                   <div className="flex items-center flex-wrap">
                     <Link href="/" className="text-indigo-500 inline-flex items-center md:mb-2 lg:mb-0">
                       Learn More
