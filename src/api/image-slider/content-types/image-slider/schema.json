@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "image_sliders",
+  "info": {
+    "singularName": "image-slider",
+    "pluralName": "image-sliders",
+    "displayName": "ImageSlider",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "multi_tenancy_node": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::multi-tenancy.node",
+      "inversedBy": "image_sliders"
+    }
+  }
+}

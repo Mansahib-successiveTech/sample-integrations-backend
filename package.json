@@ -16,20 +16,26 @@
     "upgrade:dry": "npx @strapi/upgrade latest --dry"
   },
   "dependencies": {
+    "@strapi/design-system": "2.2.0",
+    "@strapi/icons": "2.2.0",
     "@strapi/plugin-cloud": "5.12.6",
     "@strapi/plugin-users-permissions": "5.12.6",
     "@strapi/strapi": "^5.12.7",
+    "@strapi/ui-primitives": "2.2.0",
     "@strapi/utils": "^5.12.7",
     "axios": "^1.9.0",
     "better-sqlite3": "11.3.0",
     "fs-extra": "^10.0.0",
     "jsforce": "^3.8.1",
     "mime-types": "^2.1.27",
+    "multi-tenancy": "file:../../../multi-tenancy plugin",
+    "passport-google-oauth2": "^0.2.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-router-dom": "^6.0.0",
     "shopify-api-node": "^3.15.0",
-    "styled-components": "^6.0.0"
+    "styled-components": "^6.0.0",
+    "zod": "^4.1.8"
   },
   "engines": {
     "node": ">=18.0.0 <=22.x.x",

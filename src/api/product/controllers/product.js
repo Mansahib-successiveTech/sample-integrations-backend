@@ -26,10 +26,13 @@ module.exports = {
             pageSize: ctx.query.pageSize || 10, // Default page size
           },
         });
+        console.log('Fetched Products:', products);
 
         const finalProductWithShopify = await Promise.all(products.map(async (product) => {
           const { shopifyId } = product;
+          console.log(shopifyId);
           const shopifyProduct = await shopify.product.get(shopifyId);
+          console.log('Shopify Product:', shopifyProduct);
           return {
             ...product,
             shopifyProduct: shopifyProduct,
